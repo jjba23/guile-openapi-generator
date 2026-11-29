@@ -5,8 +5,8 @@
 #+language: en
 #+options: toc:nil
 
-[[https://jointhefreeworld.org/ggg/dist/scheme-guile.svg]] [[https://jointhefreeworld.org/ggg/dist/gnu-guix.svg]] [[https://jointhefreeworld.org/ggg/dist/maak.svg]]
-[[https://jointhefreeworld.org/ggg/dist/license-mit.svg]] [[https://img.shields.io/badge/docs%20license-CC%20BY%204.0-2ea44f.svg]] [[https://img.shields.io/badge/CI-Byggsteg%20%7C%20GitHub-2ea44f.svg]]
+[[./badges/scheme-guile.svg]] [[./badges/gnu-guix.svg]] [[./badges/maak.svg]] [[./badges/license-mit.svg]] [[./badges/docs-license-cc-by-4.0.svg]]
+[[./badges/byggsteg-github.svg]]
 
 #+attr_html: :width 160 :alt Guile OpenAPI Generator logo
 [[file:logo.svg]]
