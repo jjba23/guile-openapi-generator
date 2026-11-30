@@ -91,3 +91,5 @@ guile -L ./src -L ./test -c '(exit ((@ (veritas runner) run-tests)))'
 %{_libdir}/guile/3.0/site-ccache/openapi-generator.go
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.15
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
