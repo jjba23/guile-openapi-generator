@@ -9,6 +9,14 @@ on:
   push:
     branches: [trunk]
 
+# The pipeline a push to trunk runs: the suite, and then the API reference
+# `dokgen' writes published to the web directory.  One job, so a red suite is
+# never published; Byggsteg runs the tasks as separate steps, so the deploy
+# behind a failed test is not applied.
+#
+# `maak-deploy' is `sudo maak deploy', which acts on the machine Byggsteg runs
+# on rather than in the clone, and that is why it is a task of its own here.
+
 permissions:
   contents: read
 
@@ -19,7 +27,7 @@ jobs:
     with:
       job-code: |
         (lambda()
-          `(((task . ("maak-test"))
+          `(((task . ("maak-test" "maak-deploy"))
              (project . "%%BYGGSTEG_PROJECT%%")
              (branch-name . "%%BYGGSTEG_BRANCH%%")
              (clone-url . "%%BYGGSTEG_CLONE_URL%%")

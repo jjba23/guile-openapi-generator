@@ -168,6 +168,7 @@ Everything developer-facing goes through [[https://codeberg.org/jjba23/maak][maa
 | =maak generate= | Generate a client, controllers and models from =examples/petstore.yaml=                 |
 | =maak fmt=      | Format every =.scm= file with =guix style=                                              |
 | =maak docs=     | Generate the HTML API documentation                                                     |
+| =maak deploy=   | Generate the API documentation and publish it to the web directory                      |
 | =maak dev=      | Re-run the tests whenever a source, fixture or spec changes                             |
 | =maak package-smoke=   | Install into =dist/root= with the shared installer, then run both commands       |
 | =maak package-tar=     | Write the last commit as =dist/guile-openapi-generator-VERSION.tar.gz=           |
