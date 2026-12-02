@@ -144,11 +144,13 @@ pages under docs/ are Org, and are not part of this build."
                 "<script src=\"dokgen.js\" defer></script>"))
          "-o" "doc/api-dist/index.html"
          "./doc/api/index.texi"))
-  (for-each (lambda (asset)
-              (when (file-exists? (~ "doc/api/~a" asset))
-                (cp (~ "doc/api/~a" asset) "doc/api-dist"
-                    #:force? #t #:verbose? #t)))
-            '("dokgen.css" "dokgen.js"))
+  ;; `dokgen' writes the stylesheet, the script, the bundled Mermaid and the
+  ;; chapter's index beside the Texinfo, and `texi2any' copies none of them, so
+  ;; the names are read off the directory rather than listed here.
+  (for-each (lambda (name)
+              (cp (~ "doc/api/~a" name) "doc/api-dist"
+                  #:force? #t #:verbose? #t))
+            (scandir "doc/api" (lambda (name) (string-prefix? "dokgen" name))))
   (when (file-exists? "doc/api/diagrams")
     (cp "doc/api/diagrams" "doc/api-dist" #:force? #t #:verbose? #t)))
 
