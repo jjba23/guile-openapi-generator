@@ -91,6 +91,8 @@ guile -L ./src -L ./test -c '(exit ((@ (veritas runner) run-tests)))'
 %{_libdir}/guile/3.0/site-ccache/openapi-generator.go
 
 %changelog
+* Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.18
+- A push to trunk now publishes the API reference the README links to: maak-deploy runs after maak-test and writes the dokgen output to the web directory.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.17
 - Every asset ~dokgen~ writes is copied beside the chapter, so a published API reference no longer 404s on ~dokgen-index.json~ and ~dokgen-mermaid.js~.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.16

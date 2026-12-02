@@ -1,3 +1,9 @@
+guile-openapi-generator (0.1.18-1) unstable; urgency=medium
+
+  * A push to trunk now publishes the API reference the README links to: maak-deploy runs after maak-test and writes the dokgen output to the web directory.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Wed, 02 Dec 2026 16:00:21 +0100
+
 guile-openapi-generator (0.1.17-1) unstable; urgency=medium
 
   * Every asset ~dokgen~ writes is copied beside the chapter, so a published API reference no longer 404s on ~dokgen-index.json~ and ~dokgen-mermaid.js~.
