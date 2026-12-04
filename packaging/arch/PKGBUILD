@@ -5,11 +5,11 @@
 
 # Maintainer: Josep Bigorra <jjbigorra@gmail.com>
 pkgname=guile-openapi-generator
-pkgver=0.1.0
+pkgver=0.1.20
 pkgrel=1
 pkgdesc="OpenAPI 3 to Guile Scheme code generator"
 arch=('any')
-url="https://codeberg.org/jjba23/guile-openapi-generator"
+url="https://github.com/jjba23/guile-openapi-generator"
 license=('MIT')
 
 depends=(
@@ -35,10 +35,12 @@ optdepends=(
 )
 
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-# This recipe tracks the version in the tree.  The tag and its tarball are cut
-# from that tree, so the checksum is filled in with `updpkgsums' when the tag is
-# published; packaging/README.org describes the release steps.
-sha256sums=('SKIP')
+# The recipe tracks the version in the tree, and the tag is cut from that
+# tree, so the checksum names the tarball of the published tag: fill it in with
+# `updpkgsums' once the tag exists.  The archive unpacks into the versioned
+# directory, which is why the two steps below descend into
+# "$srcdir/$pkgname-$pkgver" rather than into the bare package name.
+sha256sums=('06a24e0986ec581c130783e5a6fb7f6921250d17fbf7a9228a34c3afabafd3b4')
 
 # veritas is produced by the same packaging batch; build it first.
 
@@ -56,7 +58,7 @@ _compiled_dir() {
 }
 
 check() {
-  cd "$srcdir/guile-openapi-generator"
+  cd "$srcdir/$pkgname-$pkgver"
 
   # The suites read the fixtures and write their generated trees relative to
   # the sources, so they run from the checkout rather than from a copy.
@@ -68,7 +70,7 @@ check() {
 }
 
 package() {
-  cd "$srcdir/guile-openapi-generator"
+  cd "$srcdir/$pkgname-$pkgver"
 
   # The layout — launcher, manual page, modules and their byte-compiled
   # copies — comes from the installer every recipe and the container share,

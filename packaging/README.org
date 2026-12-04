@@ -94,11 +94,13 @@ compares the label against ~guile-openapi-generator --version~ and fails when
 they disagree, so an image tagged =X.Y.Z= cannot hold different code.
 
 The Arch source is the release tarball, and a tarball has no checksum before it
-exists: the recipe is committed with =sha256sums=('SKIP')= and the checksum is
-filled in by running =updpkgsums= in =arch/= once the tag is published.  The
-other two recipes are updated by the release itself — =debian/changelog= gains an
-entry, the openSUSE service takes the version from the tag, and
-=debian/watch= tells =uscan= where the tags are.
+exists: the recipe is committed with =sha256sums=('SKIP')= while =pkgver= names a
+tag nobody has pushed yet, and =updpkgsums= in =arch/= fills it in once the tag
+is published — which is the state the recipe is in now.  The archive unpacks into
+=$pkgname-$pkgver= rather than into the bare package name, so =check()= and
+=package()= descend into that.  The other two recipes are updated by the release
+itself — =debian/changelog= gains an entry, the openSUSE service takes the
+version from the tag, and =debian/watch= tells =uscan= where the tags are.
 
 * What each recipe proves
 
