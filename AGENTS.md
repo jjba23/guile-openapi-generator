@@ -7,7 +7,7 @@ over general advice, and the narrowest rule here wins over the broadest.
 
 ## ponytail
 
-`DietrichGebert/ponytail` at `96608e078b2d5ea607c5c3b8b5a54d1c1fba6846`, `skills/ponytail/SKILL.md`, MIT licensed.
+`DietrichGebert/ponytail` at `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10`, `skills/ponytail/SKILL.md`, MIT licensed.
 
 ---
 name: ponytail

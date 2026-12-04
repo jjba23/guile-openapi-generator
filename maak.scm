@@ -345,7 +345,7 @@ with the same command; the checksum in the recipe has to be filled in with
 ;; skill hosted elsewhere needs a URL of its own.
 
 (define ponytail-commit
-  "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846")
+  "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10")
 
 (define tdd-commit
   "22f0b463e7a5e579904dd6211a520321035526f7")

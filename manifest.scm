@@ -32,7 +32,7 @@
     ;; body was evaluated while the spec file was loaded, so any body that had
     ;; to start something (the test HTTP server, for instance) ran before the
     ;; runner was in charge and hung the whole suite.
-    (version "1.6.0")
+    (version "1.6.8")
     (source
      (origin
        (method git-fetch)
@@ -42,7 +42,7 @@
        (file-name (git-file-name name version))
        (sha256
         (base32
-         "1lb80y2dks68a2jlr5xix9m8pyqnzwiqiaynbl05p463xxhzs0v7"))))
+         "0xkg1nc30d4qr741i06dchyjym44add1zwgmbmx9zx7gr0kznj8s"))))
     (build-system guile-build-system)
     (arguments
      (list
