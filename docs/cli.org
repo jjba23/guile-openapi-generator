@@ -10,7 +10,7 @@
 :END:
 
 #+begin_example
-guile-openapi-generator 0.1.0
+guile-openapi-generator 0.1.19
 
 Usage: openapi-generator generate --input SPEC --output DIR [options]
 

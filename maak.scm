@@ -619,7 +619,11 @@ fails the build instead of shipping."
 ;; Every other file that carries the version, and the pattern that finds it
 ;; there.  The first group of each pattern is the version.
 (define version-copies
-  '())
+  '(;; The command-line page shows what `generate --help' prints, and its first
+    ;; line is the version, so the page would otherwise go stale one release at
+    ;; a time.
+    ("docs/cli.org"
+     . "guile-openapi-generator ([0-9]+\\.[0-9]+\\.[0-9]+)")))
 
 ;; The file the release notes are kept in, the level its release headings are
 ;; written at, and the heading its notes sit under.  #f when the repository
