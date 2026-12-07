@@ -91,6 +91,8 @@ guile -L ./src -L ./test -c '(exit ((@ (veritas runner) run-tests)))'
 %{_libdir}/guile/3.0/site-ccache/openapi-generator.go
 
 %changelog
+* Mon Dec 07 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.21
+- Pin Guix master and the channel that carries jointhefreeworld 2.0.14, and name 0.1.20 and the tarball of its tag in the Arch packaging.
 * Fri Dec 04 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.20
 - Builds against Guix master at 8c7f8761 and the jointhefreeworld channel at the head of trunk, which carries guile-dokgen 0.25.0: a diagram zooms into its layers and follows the light under the pointer, and the page's behaviour is written in TypeScript. The suite runs on guile-veritas 1.6.8, whose run pipeline is drawn rather than transcribed.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.1.19
