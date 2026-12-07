@@ -12,7 +12,7 @@
         (name 'guix)
         (url "https://codeberg.org/guix/guix.git")
         (branch "master")
-        (commit "8c7f8761093b58a3615ea7ded089aa4aaa174ebf")
+        (commit "da72b1c1c9d2f3eae955bb0e4b3edfa400da66bb")
         (introduction
          (make-channel-introduction
           "9edb3f66fd807b096b48283debdcddccfea34bad"
@@ -25,7 +25,7 @@
         ;; `guile-dokgen', which `manifest.scm' names, comes from this
         ;; channel, so the Guix revision and the collection are pinned
         ;; together.
-        (commit "4ab95b870b3ab591f4a21fde035b44e9b0eecca6")
+        (commit "70e6935f3aeb6aeb0e9c5ee7672ff36466078af1")
         (introduction
          (make-channel-introduction
           "b0ac3f05075d7959860fc9e1db5871acddea3986"
