@@ -1,7 +1,7 @@
 ;; guile-openapi-generator - OpenAPI 3 to Guile Scheme code generator
 ;;
 ;; SPDX-License-Identifier: MIT
-;; Copyright © Josep Bigorra <jjbigorra@gmail.com>
+;; Copyright ?? Josep Bigorra <jjbigorra@gmail.com>
 
 ;;; Commentary:
 ;;
@@ -59,7 +59,7 @@
             generator-version))
 
 (define generator-version
-  "0.1.21")
+  "0.1.22")
 
 ;;; Commentary:
 ;;; Writing files
