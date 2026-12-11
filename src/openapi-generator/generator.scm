@@ -59,7 +59,7 @@
             generator-version))
 
 (define generator-version
-  "0.1.22")
+  "0.1.23")
 
 ;;; Commentary:
 ;;; Writing files
