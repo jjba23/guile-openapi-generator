@@ -224,8 +224,8 @@ bytevector, so a binary part is not damaged by a text round-trip; a controller
 parses the parts with =parse-multipart-body= and coerces them the same way.
 
 Media types are negotiated rather than guessed.  The client sends =Accept= as
-the declared response types in preference order ??? JSON, then text, then form,
-then multipart, then everything else, with declaration order breaking ties ??? and
+the declared response types in preference order — JSON, then text, then form,
+then multipart, then everything else, with declaration order breaking ties — and
 decodes the response by the =Content-Type= it actually received.  A controller
 does the same for requests: the actual request =Content-Type= picks the declared
 media type to decode, so a client that sends text to an operation that also
@@ -254,8 +254,8 @@ alists, the merge patch as a validated =<io-k8s-api-core-v1-pod>= record.  A bod
 is decoded as its schema says and *validated* as one, because that is what the
 specification claims a body of that media type is.
 
-A body whose schema is not a named component ??? the JSON Patch array above is one
-??? is decoded by the shape itself, with the same expression the models use
+A body whose schema is not a named component — the JSON Patch array above is one
+— is decoded by the shape itself, with the same expression the models use
 internally, instead of calling a =jso->= converter that only exists for named
 schemas.
 
@@ -298,8 +298,8 @@ Every flag has a keyword argument, and the same run is a function call:
 
 | Keyword                         | Default          | Meaning                                                    |
 |---------------------------------+------------------+------------------------------------------------------------|
-| =#:document=                    | ???                | a parsed specification (exactly one of this and =#:input=) |
-| =#:input=                       | ???                | the file to read (.yaml or .json)                          |
+| =#:document=                    | —                | a parsed specification (exactly one of this and =#:input=) |
+| =#:input=                       | —                | the file to read (.yaml or .json)                          |
 | =#:output=                      | ="generated"=    | where the files go                                         |
 | =#:module=                      | the API title    | the root module name                                       |
 | =#:controllers=                 | ='vanilla=       | =vanilla=, =artanis= or =none=                             |
@@ -311,12 +311,12 @@ Every flag has a keyword argument, and the same run is a function call:
 | =#:self-contained?=             | =#f=             | copy the runtime next to the generated code                |
 | =#:validate?=                   | =#t=             | validate the specification before generating               |
 | =#:model-suffix=                | =""=             | append a suffix to every generated model name              |
-| =#:operation-id-transform=      | ???                | a procedure or =REGEX:REPLACEMENT= applied to operationIds |
+| =#:operation-id-transform=      | —                | a procedure or =REGEX:REPLACEMENT= applied to operationIds |
 | =#:header?=                     | =#t=             | write the banner comment at the top of generated files     |
-| =#:header-text=                 | ???                | an extra banner paragraph (license or disclaimer)          |
+| =#:header-text=                 | —                | an extra banner paragraph (license or disclaimer)          |
 | =#:dependencies=                | ='none=          | =none= or =guix= to write a =dependencies.scm= manifest    |
-| =#:json-schema-file=            | ???                | read a JSON Schema document instead of an OpenAPI one      |
-| =#:json-schema-root-name=       | ???                | name the schema generated from a JSON Schema's top level   |
+| =#:json-schema-file=            | —                | read a JSON Schema document instead of an OpenAPI one      |
+| =#:json-schema-root-name=       | —                | name the schema generated from a JSON Schema's top level   |
 | =#:api-fragments=               | ='()=            | partial OpenAPI documents merged into the primary one      |
 | =#:headers=                     | ='()=            | headers sent on remote fetches and remote =$ref=s          |
 | =#:resolve-external=            | ='none=          | =none=, =targeted= or =aggressive= external reference mode |

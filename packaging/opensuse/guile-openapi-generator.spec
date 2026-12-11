@@ -53,8 +53,8 @@ security schemes in the specification.
 # the interpreter's compiled-module directory.
 
 %install
-# The layout ??? launcher, manual page, modules and their byte-compiled
-# copies ??? comes from the installer every recipe and the container share.
+# The layout — launcher, manual page, modules and their byte-compiled
+# copies — comes from the installer every recipe and the container share.
 # It asks Guile's pkg-config file for the two directories, so the modules
 # land where this distribution's Guile looks for them (%{_libdir} here,
 # the multiarch libdir on Debian, /usr/lib on Arch).
